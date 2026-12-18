@@ -2,12 +2,79 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ecommerce-website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css" />
+    <title>Ecommerce Website</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <!--Start navbar section-->
+    <header class="section-navbar">
+      <section class="top_txt">
+        <div class="head container">
+          <div class="head_txt">
+            <p>Free Shipping, 30-day return or refund guarantee.</p>
+          </div>
+          <div class="sign_in_up">
+            <a href="#">SIGN UP</a>
+            <a href="#">SIGN IN</a>
+          </div>
+        </div>
+      </section>
+      <div class="container">
+        <div class="navbar-brand">
+          <a href="index.html">
+            <img
+              src="./Images/logo.jpg"
+              alt="Electronics logo"
+              class="logo"
+              width="40%"
+              height="70%"
+            />
+          </a>
+        </div>
+        <nav class="navbar">
+       <ul>
+        <li class="nav-item">
+          <a href="/" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link">About</a>
+        </li><li class="nav-item">
+          <a href="products.html" class="nav-link">Products</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item">
+        <a href="addToCart.html" class="nav-link add-to-cart-button" id="cartValue">
+           <i class="fa-solid fa-cart-shopping">0</i>          
+        </a>
+        </li>
+       </ul>
+       </nav>
+      </div>
+    </header>
+    <!-- Start Home Hero Section-->
+     <main>
+      <section class="section-hero">
+      <div class="container grid grid-two--cols">
+        <div class="section-hero--content">
+          <p class="hero-subheading">Explore the latest in Tech Industries.</p>
+          <h1 class="hero-heading">Your destination for cutting-Edge Gadgets!</h1>
+          <p class="hero-para">
+            Welcome to Thapa eComStore, your ultimate destination for
+            cutting-edge gadgets! Explore the latest in tech innovation
+            and style with us. Shop now and discover a world of possiblilities.
+          </p>
+        </div>
+        <div class="section-hero-image" data-aos="fade-up" data-aos-delay="600">
+          <figure>
+            <img src="./Images/heroSection.svg" alt="coding language using html css js">
+          </figure>
+        </div>
+      </div>
+      </section>
+     </main>
   </body>
 </html>
