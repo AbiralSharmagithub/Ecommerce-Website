@@ -234,7 +234,7 @@ textarea:focus-visible {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.8rem; /* we override the main container padding property  */
+  padding: 1.8rem; /* we override te main container padding property  */
 }
 .section-navbar img {
   width: 14%;
@@ -278,9 +278,11 @@ textarea:focus-visible {
 /***** Hero Section *****/
 
 main {
-  height: 84vh;
+  min-height: 84vh;
+  height: auto;
   position: relative;
   background-color: #d9e9ff;
+  overflow: hidden;
 
   background-image: linear-gradient(
     to top right,
@@ -306,7 +308,7 @@ main {
   position: relative;
   display: block;
   width: calc(100% + 1.3px);
-  height: 12rem;
+  height: 5rem;
 }
 
 .custom-shape-divider-bottom-1696038172 .shape-fill {
@@ -337,12 +339,12 @@ main .section-hero {
   }
 
   & .hero-heading {
-    font-size: 5.8rem;
+    font-size: 3.4rem;
     line-height: 1.5;
     initial-letter: -0.2rem;
     text-transform: capitalize;
     color: #003b99;
-    font-family: "Jost";
+    font-family: sans-serif;
   }
 
   & .hero-para {
@@ -665,13 +667,13 @@ footer {
 
 .footer-container .content_1 img {
   height: auto;
-  width: 15rem;
+  width: 12rem;
 }
 
 .footer-container {
   display: flex;
   justify-content: space-between;
-  padding: 6rem 0;
+  gap: 4rem;
 }
 
 .footer-container h4 {
@@ -1015,7 +1017,7 @@ footer {
       .section-why--choose
     )
     .grid {
-    gap: 6.4rem;
+    gap: 10.4rem;
   }
 
   .choose-center-div figure::after {
@@ -1082,7 +1084,7 @@ footer {
   }
 
   .section-hero .hero-heading {
-    font-size: 4.4rem;
+    font-size: 4.2rem;
   }
 
   footer {
@@ -1213,5 +1215,23 @@ footer {
   :is(.section-contact--homepage) .container:first-child {
     padding: 6.4rem 0rem 2.4rem 0rem;
   }
+}
+.section-navbar {
+  position: relative;
+  z-index: 100;
+}
+
+.section-navbar .container {
+  position: relative;
+}
+
+.section-navbar .navbar {
+  position: relative;
+  z-index: 101;
+}
+
+.section-navbar .navbar a {
+  position: relative;
+  z-index: 102;
 }
 /***** End  media queries Section *****/
