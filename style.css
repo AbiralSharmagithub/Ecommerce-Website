@@ -733,11 +733,15 @@ footer {
 /***** End Footer Section *****/
 
 /**** Our Home product section  Starts ***/
-#productContainer {
+  .section-products .container {
+      padding: 6.4rem 0 2.4rem 0;
+  }
+ #productContainer {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 4.8rem;
-
+  grid-template-columns: repeat(3,minmax(0,1fr) );
+  gap: 2.8rem;
+  justify-items: center; 
+  margin-top: 5rem;
   & .information {
     display: flex;
     flex-direction: column;
@@ -745,27 +749,42 @@ footer {
     gap: 1rem;
   }
 }
-
-.cards {
-  display: flex;
+ /*.cards {*/
+  /* display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   gap: 2.5rem;
-  width: 36rem;
-  padding: 1.6rem;
-  /* max-width: 1000px; */
-  margin: 1.8vh auto;
+  max-width: 36rem;
+  padding: 1.6rem;  */
+  /* max-width: 1000px; */ 
+  /* margin: 1.8vh auto;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
-  border-radius: 0.3rem;
+  border-radius: 0.3rem;  */
   /*border: 0.1rem solid #ccc;
+  /* 
   */
-  -webkit-border-radius: 0.2rem;
+ /* -webkit-border-radius: 0.2rem;
   -moz-border-radius: 0.3rem;
   -ms-border-radius: 0.3rem;
   -o-border-radius: 0.3rem;
-  -webkit-border-radius: 0.3rem;
-}
+  -webkit-border-radius: 0.3rem;  
+}   */
+   .cards {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.5rem;
 
+  width: 100%;
+  max-width: 36rem;
+  min-width: 0;
+
+  padding: 1.6rem;
+  margin: 0;
+
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  border-radius: 0.3rem;
+}
 .category {
   background-color: #e7d6d6;
   padding: 0.3rem 1.2rem;
@@ -785,14 +804,22 @@ footer {
 }
 
 .productPriceElement,
-.productQuantityElement,
-.productStockElement {
-  display: flex;
+.productQuantityElement {
+  /* display: flex;
   gap: 2rem;
   align-items: center;
-  text-align: center;
+  text-align: center; */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
 }
-
+.productStockElement {
+  display: flex;
+  gap: 1rem;
+}
 .productPriceElement {
   margin: 0.8rem 0;
 }
@@ -803,13 +830,22 @@ footer {
 }
 
 .stockElement {
-  display: grid;
+  /* display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: center;
   border: 0.2rem solid var(--borderColor);
   border-radius: 0.8rem;
-  margin: 0.8rem 0;
+  margin: 0.8rem 0; */
+   display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
 
+  width: 18rem;
+  max-width: 100%;
+
+  border: 0.2rem solid var(--borderColor);
+  border-radius: 0.8rem;
+  margin: 0.8rem 0;
   & button {
     background-color: transparent;
     color: var(--buttonColor);
