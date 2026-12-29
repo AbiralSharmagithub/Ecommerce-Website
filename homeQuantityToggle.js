@@ -21,6 +21,6 @@ let quantity = parseInt(productQuantity.getAttribute("data-quantity")) || 1;
     }
  }
    productQuantity.innerText = quantity;
-   productQuantity.setAttribute("data-quantity",quantity);
+   productQuantity.setAttribute("data-quantity",quantity.toString());
    return quantity;
 }
