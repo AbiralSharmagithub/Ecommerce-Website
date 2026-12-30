@@ -1,6 +1,7 @@
 import products from "./api/product.json";
 import { fetchQuantityFromCartLs } from "./fetchQuantityFromCartLs";
 import { getCartProductFromLS } from "./getCartProducts";
+import { removeProdFromCart } from "./removeProdFromCart";
 
 let cartProducts = getCartProductFromLS();
 let filterProducts = products.filter((curProd)=>{
@@ -21,6 +22,11 @@ const showCartProduct=()=>{
       productClone.querySelector(".productImage").src = image;
       productClone.querySelector(".productQuantity").textContent =lSActualData.quantity ;
       productClone.querySelector(".productPrice").textContent = lSActualData.price ;
+      productClone.querySelector(".remove-to-cart-button").addEventListener('click',
+        ()=>
+          removeProdFromCart(id)
+        
+  );
       cartElement.appendChild(productClone);
     })
 };
