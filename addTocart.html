@@ -1,0 +1,159 @@
+<!doctype html>
+ <html lang="en">
+   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css" />
+    <title>Ecommerce Website</title>
+  </head>
+  <body>
+     <!--Start navbar section-->
+     <header class="section-navbar">
+       <section class="top_txt">
+         <div class="head container">
+          <div class="head_txt">
+            <p>Free Shipping, 30-day return or refund guarantee.</p>
+          </div>
+          <div class="sign_in_up">
+            <a href="#">SIGN UP</a>
+            <a href="#">SIGN IN</a>
+          </div>
+          </div>
+        </section>
+        <div class="container">
+         <div class="navbar-brand">
+          <a href="/index.html">
+          <img
+          src="/Images/logo.jpg"
+          alt="Electronics logo"
+          class="logo"
+           />
+          </a>
+        </div>
+
+     <nav class="navbar">
+   <ul>
+      <li class="nav-item">
+        <a href="/index.html" class="nav-link">Home</a>
+      </li>
+
+     <li class="nav-item">
+        <a href="/about.html" class="nav-link">About</a>
+     </li>
+
+      <li class="nav-item">
+        <a href="/products.html" class="nav-link">Products</a>
+      </li>
+
+     <li class="nav-item">
+       <a href="/contact.html" class="nav-link">Contact</a>
+     </li>
+
+     <li class="nav-item">
+       <a href="/addToCart.html" class="nav-link add-to-cart-button" id="cartValue">
+         <i class="fa-solid fa-cart-shopping">0</i> 
+       </a>
+     </li>
+   </ul>
+  </nav>
+  </div>
+  </header>
+  <!--End of navbar section-->
+  <section class="addToCartElement">
+    <div class="container">
+        <section>
+            <div id="productCartContainer">
+
+            </div>
+        </section>
+        <section class="productCartTotalElem">
+          <div class="productCartTotalElement">
+             <p>Selected offer summary</p>
+             <div class="productOrderTotal">
+                 <div>
+                     <p>Sub Total:</p>
+                     <p class="productSubTotal">0</p>
+                 </div>
+                 <div>
+                    <p>Tax:</p>
+                    <p class="productTax">रु 50</p>
+                 </div>
+                 <hr>
+                 <div>
+                    <p>Final Total:</p>
+                    <p class="productFinalTotal">0</p>
+                 </div>
+                </div>
+          </div>
+        </section>
+    </div>
+  </section>
+  <!-- Start template product section -->
+   <template id="productCartTemplate">
+         <div class="cards" id="cardValue" >
+          <article class="information card">
+            <span class="category"></span>
+            <div class="imageContainer">
+              <img class="productImage" src="" alt="">
+            </div>
+            <h2 class="productName"></h2>
+              <p class="productPrice"></p>
+              <div class="stockElement">
+                <button class="cartIncrement">+</button>
+                <p class="productQuantity" data-quantity="">1</p>
+                <button class="cartDecrement">-</button>
+              </div>
+            <button class="add-to-cart-button remove-to-cart-button">
+             Remove
+            </button>
+          </article>
+         </div>
+        </template>
+      <!-- End product template section -->
+   <!-- Start footer section-->
+  <footer class="section-footer">
+    <div class="footer-container container">
+      <div class="content_1">
+        <img src="/Images/logo.jpg" alt="logo" >
+        <p>
+          Welcome to the Sharma EcomStore, your ultimate destination for
+          cutting-edge gadgets!
+        </p>
+         <img src="https://i.postimg.cc/Nj9dgJ98/cards.png" alt="cards" />
+      </div>
+      <div class="content_2">
+        <h4>Shopping</h4>
+        <a href="#">Computer Store</a>
+        <a href="#">Laptop Store</a>
+        <a href="#">Accessories</a>
+        <a href="#">Sales & Discount</a>
+      </div>
+      <div class="content_3">
+        <h4>Experience</h4>
+        <a href="./contact.html">Contact Us</a>
+        <a href="#">Payment Method</a>
+        <a href="#">Delivery</a>
+        <a href="#">Return & Exchange</a>
+      </div>
+      <div class="content_4">
+        <h4>NEWSLETTER</h4>
+       <p>Be the first to know about new<br/> arrivals,sales & promos!</p>
+       <div class="f-mail">
+        <input type="email" placeholder="Your Email">
+        <i class="bx bx-envelope"></i>
+       </div>
+       <hr>
+      </div>
+    </div>
+    <div class="f-design">
+      <div class="f-design-txt">
+         <p>
+          Design and Code by Sharma.
+         </p>
+      </div>
+    </div>
+  </footer>
+  <!--End of the footer-->
+  <script type="module" src="showAddToCartCards.js"></script>
+  
