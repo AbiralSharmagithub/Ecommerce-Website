@@ -1,6 +1,6 @@
 import { getCartProductFromLS } from "./getCartProducts";
 import { updateCartValue } from "./updateCartValue";
-
+getCartProductFromLS();
 export const addToCart =(event,id,stock) =>{
     let arrLocalStorageProduct = getCartProductFromLS();
     const currentProdElement = document.querySelector(`#card${id}`);
@@ -9,6 +9,28 @@ export const addToCart =(event,id,stock) =>{
     //console.log(currentProdElement);
     //console.log(quantity,price);    
     price = price.replace("रु","");
+
+    let existingProduct = arrLocalStorageProduct.find((curProd) => curProd.id === id
+    );
+    if(existingProduct && quantity > 1)
+    {
+
+       quantity = Number (existingProduct.quantity) + Number(quantity); 
+       price = Number(price*quantity); 
+       let updatedCart = {id,quantity,price};
+       updatedCart = arrLocalStorageProduct.map((curProd)=>{
+        return curProd.id === id ? updatedCart:curProd;
+       }
+    );
+    console.log(updatedCart);
+    localStorage.setItem("cartProductLs",JSON.stringify(updatedCart));
+    }
+
+      if(existingProduct)
+      { 
+       // alert("You've already add this one");
+        return false;
+      }
     price= Number(price * quantity);
     quantity= Number(quantity);
     arrLocalStorageProduct.push({id,quantity,price});
