@@ -1,7 +1,6 @@
-export const showToast=(id,operation)=>{
-  const Toast = document.createElement("div");
-  Toast.classList.add("toast");
-
+export const showToast=(operation,id)=>{
+  const toast = document.createElement("div");
+  toast.classList.add("toast");
 // set the text contex of the toast based on the operation.
 if(operation === "add")
 {
@@ -9,7 +8,6 @@ if(operation === "add")
 }
 else {
     toast.textContent = `product with id ${id} has been deleted.`;
-
 }
 document.body.appendChild(toast);
 //Automatically remove the toast after few second

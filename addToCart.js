@@ -1,4 +1,5 @@
 import { getCartProductFromLS } from "./getCartProducts";
+import { showToast } from "./showToast";
 import { updateCartValue } from "./updateCartValue";
 getCartProductFromLS();
 export const addToCart =(event,id,stock) =>{
@@ -28,6 +29,7 @@ export const addToCart =(event,id,stock) =>{
 
       if(existingProduct)
       { 
+        showToast("add",id);
        // alert("You've already add this one");
         return false;
       }
@@ -35,7 +37,6 @@ export const addToCart =(event,id,stock) =>{
     quantity= Number(quantity);
     arrLocalStorageProduct.push({id,quantity,price});
     localStorage.setItem("cartProductLs",JSON.stringify(arrLocalStorageProduct));
-    
     //update the cart button value
     updateCartValue(arrLocalStorageProduct);
 }
