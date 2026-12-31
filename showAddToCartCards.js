@@ -1,6 +1,7 @@
 import products from "./api/product.json";
 import { fetchQuantityFromCartLs } from "./fetchQuantityFromCartLs";
 import { getCartProductFromLS } from "./getCartProducts";
+import { incrementDecrement } from "./incrementDecrement";
 import { removeProdFromCart } from "./removeProdFromCart";
 
 let cartProducts = getCartProductFromLS();
@@ -21,7 +22,14 @@ const showCartProduct=()=>{
       productClone.querySelector(".productName").textContent = name;
       productClone.querySelector(".productImage").src = image;
       productClone.querySelector(".productQuantity").textContent =lSActualData.quantity ;
-      productClone.querySelector(".productPrice").textContent = lSActualData.price ;
+      productClone.querySelector(".productPrice").textContent = lSActualData.price;
+      //handle increment and decrement button
+      productClone.querySelector(".stockElement").addEventListener(
+        'click',(event)=>{
+         incrementDecrement(event,id,stock,price);
+        }
+      )
+
       productClone.querySelector(".remove-to-cart-button").addEventListener('click',
         ()=>
           removeProdFromCart(id)
