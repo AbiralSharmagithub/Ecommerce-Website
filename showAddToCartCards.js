@@ -3,6 +3,7 @@ import { fetchQuantityFromCartLs } from "./fetchQuantityFromCartLs";
 import { getCartProductFromLS } from "./getCartProducts";
 import { incrementDecrement } from "./incrementDecrement";
 import { removeProdFromCart } from "./removeProdFromCart";
+import { updateCartProductTotal } from "./updateCartProductTotal";
 
 let cartProducts = getCartProductFromLS();
 let filterProducts = products.filter((curProd)=>{
@@ -40,3 +41,5 @@ const showCartProduct=()=>{
 };
 
 showCartProduct();
+//calculating the card total in your cartProducts page.
+updateCartProductTotal();
