@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css" />
+    <title>Ecommerce Website</title>
+  </head>
+  <body>
+    <!--Start navbar section-->
+    <header class="section-navbar">
+      <section class="top_txt">
+        <div class="head container">
+          <div class="head_txt">
+            <p>Free Shipping, 30-day return or refund guarantee.</p>
+          </div>
+          <div class="sign_in_up">
+            <a href="#">SIGN UP</a>
+            <a href="#">SIGN IN</a>
+          </div>
+        </div>
+      </section>
+      <div class="container">
+        <div class="navbar-brand">
+  <a href="/index.html">
+    <img
+      src="/Images/logo.jpg"
+      alt="Electronics logo"
+      class="logo"
+    />
+  </a>
+</div>
+
+<nav class="navbar">
+  <ul>
+    <li class="nav-item">
+      <a href="/index.html" class="nav-link">Home</a>
+    </li>
+
+    <li class="nav-item">
+      <a href="/about.html" class="nav-link">About</a>
+    </li>
+
+    <li class="nav-item">
+      <a href="/products.html" class="nav-link">Products</a>
+    </li>
+
+    <li class="nav-item">
+      <a href="/contact.html" class="nav-link">Contact</a>
+    </li>
+
+    <li class="nav-item">
+      <a href="/addToCart.html" class="nav-link add-to-cart-button" id="cartValue">
+        <i class="fa-solid fa-cart-shopping">0</i> 
+      </a>
+    </li>
+  </ul>
+</nav>
+      </div>
+    </header>
+     <!--Start Extra Product Section-->
+     <section class="section-extra-product">
+      <div class="container grid grid-three-cols">
+        <div class="div-extra grid grid-two--cols">
+          <div class="extra-text">
+            <p>new year sale</p>
+            <h3>get and extra 50% off</h3>
+            <a href="#">Show now</a>
+          </div>
+          <div class="extra-img extra-laptop">
+            <img src="/Images/laptop.png" alt="">
+          </div>
+        </div>
+        <div class="div-extra grid grid-two--cols">
+          <div class="extra-text">
+            <p>new year sale</p>
+            <h3> 40% discount on speaker</h3>
+            <a href="#">Show now</a>
+          </div>
+          <div class="extra-img ">
+            <img src="/Images/headphoneEcom.png" alt="">
+          </div>
+        </div>
+        <div class="div-extra grid grid-two--cols">
+          <div class="extra-text">
+            <p>new year sale</p>
+            <h3>get and extra 50% off</h3>
+            <a href="#">Show now</a>
+          </div>
+          <div class="extra-img ">
+            <img src="/Images/mobiles.png" alt="">
+          </div>
+        </div>
+      </div>
+     </section>
+     <!--End of Extra Product Section-->
+     <!--Start policy-->
+     <section class="section-policy">
+       <div class="container grid grid-four--cols">   
+        <div class="div-policy">
+          <div class="icons">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <div class="div-policy-text">
+            <p>worldwide shipping</p>
+            <p>order above $100</p>
+          </div>
+        </div>
+        <div class="div-policy">
+          <div class="icons">
+            <i class="fa-solid fa-rotate"></i>
+          </div>
+          <div class="div-policy-text">
+            <p>Easy 30 days return</p>
+            <p>Back return in 7 Days</p>
+          </div>
+        </div>
+        <div class="div-policy">
+          <div class="icons">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+          </div>
+          <div class="div-policy-text">
+            <p>money back guarantee</p>
+            <p>guarantee within 30-days </p>
+          </div>
+        </div>
+         <div class="div-policy">
+          <div class="icons">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div class="div-policy-text">
+            <p>Easy online support</p>
+            <p>24/7 anytime support</p>
+          </div>
+        </div>
+       </div>
+     </section>
+     <!--End policy-->
+     <!--Start product policy-->
+     <section class="section-products" >
+       <div class="container">
+        <div class="section-common-heading"><h2>Checkout Sharma store</h2>
+        </div>                 
+          </div>
+          <div class="container">
+           <div id="productContainer">
+            </div>
+          </div>
+     </section>
+     <!-- Start product template section -->
+        <template id="productTemplate">
+         <div class="cards" id="cardValue" >
+          <article class="information [card]">
+            <span class="category"></span>
+            <div class="imageContainer">
+              <img class="productImage" src="" alt="">
+            </div>
+            <h2 class="productName"></h2>
+            <div class="productRating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="productDescription"></p>
+            <div class="productPriceElement">
+              <p class="productPrice"></p>
+              <p class="productActualPrice"></p>
+            </div>
+            <div class="productStockElement">
+              <p class="productProperty">Total Stock Available:</p>
+              <p class="productStock"></p>
+            </div>
+            <div class="productQuantityElement">
+              <p class="productProperty">Quantity(Pieces)</p>
+              <div class="stockElement">
+                <button class="cartIncrement">+</button>
+                <p class="productQuantity">1</p>
+                <button class="cartDecrement">-</button>
+              </div>
+            </div>
+            <button class="add-to-cart-button">
+             <i class="fa-solid fa-cart-shopping"></i>Add To Cart
+            </button>
+          </article>
+         </div>
+        </template>
+      <!-- End product template section -->
+     <!--End product policy-->
+ <!-- Start footer section-->
+  <footer class="section-footer">
+    <div class="footer-container container">
+      <div class="content_1">
+        <img src="/Images/logo.jpg" alt="logo" >
+        <p>
+          Welcome to the Sharma EcomStore, your ultimate destination for
+          cutting-edge gadgets!
+        </p>
+         <img src="https://i.postimg.cc/Nj9dgJ98/cards.png" alt="cards" />
+      </div>
+      <div class="content_2">
+        <h4>Shopping</h4>
+        <a href="#">Computer Store</a>
+        <a href="#">Laptop Store</a>
+        <a href="#">Accessories</a>
+        <a href="#">Sales & Discount</a>
+      </div>
+      <div class="content_3">
+        <h4>Experience</h4>
+        <a href="./contact.html">Contact Us</a>
+        <a href="#">Payment Method</a>
+        <a href="#">Delivery</a>
+        <a href="#">Return & Exchange</a>
+      </div>
+      <div class="content_4">
+        <h4>NEWSLETTER</h4>
+       <p>Be the first to know about new<br/> arrivals,sales & promos!</p>
+       <div class="f-mail">
+        <input type="email" placeholder="Your Email">
+        <i class="bx bx-envelope"></i>
+       </div>
+       <hr>
+      </div>
+    </div>
+    <div class="f-design">
+      <div class="f-design-txt">
+         <p>
+          Design and Code by Sharma.
+         </p>
+      </div>
+    </div>
+  </footer>
+  <!--End of the footer-->
+  <script type="module" src="main.js"></script>
+  </body>
+</html>
